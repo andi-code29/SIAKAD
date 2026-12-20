@@ -1,0 +1,6 @@
+{
+  "name": "SIAKAD Guard Audit",
+  "description": "Dashboard pemantauan serangan siber real-time untuk sistem informasi akademik (SIAKAD) dengan pemetaan kontrol COBIT 2019 DSS05.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
